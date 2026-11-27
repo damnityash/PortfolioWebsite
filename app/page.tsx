@@ -1,4 +1,3 @@
-import { getPortfolio } from "@/lib/backbone";
 import {
   ArrowIcon,
   GithubIcon,
@@ -6,12 +5,12 @@ import {
   MailIcon,
   PhoneIcon,
 } from "@/components/icons";
+import { portfolio as p } from "@/lib/portfolio";
 
 const display = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 const telHref = (phone: string) => `tel:${phone.replace(/[^\d+]/g, "")}`;
 
-export default async function Home() {
-  const p = await getPortfolio();
+export default function Home() {
   const [first, ...rest] = p.name.split(" ");
   const last = rest.join(" ");
 

@@ -1,27 +1,27 @@
 import type { Metadata } from "next";
-import { Bricolage_Grotesque, Newsreader } from "next/font/google";
-import { getPortfolio } from "@/lib/backbone";
+import localFont from "next/font/local";
+import { portfolio } from "@/lib/portfolio";
 import "./globals.css";
 
-const bricolage = Bricolage_Grotesque({
+const bricolage = localFont({
+  src: "./fonts/bricolage-grotesque-latin.woff2",
   variable: "--font-bricolage",
-  subsets: ["latin"],
+  weight: "200 800",
   display: "swap",
 });
 
-const newsreader = Newsreader({
+const newsreader = localFont({
+  src: "./fonts/newsreader-latin.woff2",
   variable: "--font-newsreader",
-  subsets: ["latin"],
+  weight: "200 800",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPortfolio();
-  return {
-    title: `${p.name} | ${p.role}`,
-    description: p.summary.slice(0, 160),
-  };
-}
+export const metadata: Metadata = {
+  title: `${portfolio.name} | ${portfolio.role}`,
+  description: portfolio.summary.slice(0, 160),
+};
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
