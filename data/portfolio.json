@@ -1,7 +1,10 @@
 {
+  "siteUrl": "https://example.com",
   "name": "Yash Kulkarni",
   "role": "Software Engineer",
   "location": "Pune, India",
+  "photo": "/yash-kulkarni.png",
+  "resume": "",
   "summary": "Software engineer with five years of experience building reliable web products, from data-heavy dashboards to customer-facing platforms. I care about clear interfaces, well-tested code, and systems that stay easy to change. Currently focused on full-stack TypeScript and cloud infrastructure.",
   "contact": {
     "email": "yash.kulkarni@example.com",
@@ -11,6 +14,7 @@
   },
   "experience": [
     {
+      "type": "full-time",
       "company": "Northwind Labs",
       "role": "Senior Software Engineer",
       "period": "2023 – Present",
@@ -22,6 +26,7 @@
       ]
     },
     {
+      "type": "full-time",
       "company": "Brightpath Technologies",
       "role": "Software Engineer",
       "period": "2021 – 2023",
@@ -33,6 +38,7 @@
       ]
     },
     {
+      "type": "internship",
       "company": "Campus Ventures",
       "role": "Software Engineering Intern",
       "period": "2020 – 2021",
@@ -41,6 +47,20 @@
         "Shipped an internal scheduling tool used daily by a team of 30.",
         "Automated weekly reporting, saving roughly six hours of manual work per week."
       ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project One",
+      "period": "2025",
+      "description": "Placeholder: describe what the project does, your part in it and the result.",
+      "tech": ["TypeScript", "Next.js"]
+    },
+    {
+      "name": "Project Two",
+      "period": "2024",
+      "description": "Placeholder: describe what the project does, your part in it and the result.",
+      "tech": ["Python", "PostgreSQL"]
     }
   ],
   "education": [
@@ -57,16 +77,20 @@
       "items": ["TypeScript", "JavaScript", "Python", "SQL", "Go"]
     },
     {
-      "group": "Frontend",
-      "items": ["React", "Next.js", "Tailwind CSS", "Testing Library"]
-    },
-    {
-      "group": "Backend",
-      "items": ["Node.js", "Flask", "PostgreSQL", "Redis", "REST APIs"]
+      "group": "Data Engineering and Big Data",
+      "items": ["Apache Spark", "Apache Kafka", "Apache Airflow", "Hadoop"]
     },
     {
       "group": "Infrastructure",
       "items": ["AWS", "Docker", "GitHub Actions", "Terraform"]
     }
-  ]
+  ],
+  "certifications": [
+    {
+      "name": "Certification name",
+      "issuer": "Issuing organisation",
+      "year": "2025"
+    }
+  ],
+  "beyondWork": "Placeholder: share your interests, hobbies or volunteering outside work."
 }
